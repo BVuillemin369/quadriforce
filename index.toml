@@ -989,11 +989,6 @@ hash = "9f7ce01579bfa07cd81b9caf3222bcead5e1dd44f7f22e1b016ac91b4095144d"
 metafile = true
 
 [[files]]
-file = "mods/create-aeronautics.pw.toml"
-hash = "388f202e0ab2a2cc56eed792500ec92a3cdc651947203510455e8fc5cdd41569"
-metafile = true
-
-[[files]]
 file = "mods/create-big-cannons.pw.toml"
 hash = "b6ac94e91f766466186d350ed45a79fdcf7805f34d9170ccc8612ff47983a5f5"
 metafile = true
@@ -1156,11 +1151,6 @@ metafile = true
 [[files]]
 file = "mods/minecolonies.pw.toml"
 hash = "17349f449c2aab2a2b83cc0e471ab6002b039e2db56262274b4e0869d576b6e0"
-metafile = true
-
-[[files]]
-file = "mods/minions-remastered.pw.toml"
-hash = "c2402aa4658b46b21b37c389fdd84fdcb158b5ab95584f3bb4b491532bf80ddb"
 metafile = true
 
 [[files]]

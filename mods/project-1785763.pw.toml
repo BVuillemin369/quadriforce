@@ -1,0 +1,13 @@
+name = "project-1785763"
+filename = "tonicore-neoforge-1.21.1-1.1.0.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "fe9e7ec07ae27a6533ab6892e7cd4506fe15592d"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10228372
+project-id = 1785763

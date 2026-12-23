@@ -1,0 +1,8 @@
+[
+  {"version":1},
+  {"ingredient":{"id":"alexscaves:nuclear_bomb"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"recipe":"alexscaves:nuclear_bomb","recipeType":"minecraft:crafting","bookmarkType":"RECIPE"},
+  {"ingredient":{"id":"alexscaves:nuclear_furnace_component"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"tntexpansion:nuclear_strike_tnt"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"minecraft:barrier","components":"{\"minecraft:custom_name\":\u0027\"Empty Tag: c:storage_blocks/uranium\"\u0027}"},"type":"item_stack","bookmarkType":"INGREDIENT"}
+]

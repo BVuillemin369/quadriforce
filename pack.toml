@@ -1,0 +1,11 @@
+name = "quadriforce V5"
+pack-format = "packwiz:1.1.0"
+
+[index]
+file = "index.toml"
+hash-format = "sha256"
+hash = "78211d31fa276cccd45a349be5be6d0f1c591cad9837a8de27b4d2854f8f6afd"
+
+[versions]
+minecraft = "1.21.1"
+neoforge = "21.1.268"

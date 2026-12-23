@@ -1,0 +1,13 @@
+name = "FatePhantasms"
+filename = "FatePhantasms-neoforge-1.21.1-1.0.0-r464.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "53e83aa5296f6d7a34f0848308379d53eca1f76b"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10501434
+project-id = 1692431

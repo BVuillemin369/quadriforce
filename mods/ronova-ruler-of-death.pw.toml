@@ -1,0 +1,13 @@
+name = "Ronova: Ruler of Death"
+filename = "ronova-neoforge-1.13.1-mc1.21.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "b0f94ef97d595676c1afdca1f597eb17ce53ea1b"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9635822
+project-id = 1734082

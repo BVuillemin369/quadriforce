@@ -1,0 +1,44 @@
+#TNT Expansion
+[general]
+	#Maximum radius (in blocks) any TNT may reach.
+	# Default: 192
+	# Range: 8 ~ 512
+	maxBlastRadius = 192
+	#Block writes allowed per tick. Lower it if huge TNTs lag your server.
+	# Default: 260000
+	# Range: 8000 ~ 4000000
+	blocksPerTick = 260000
+	#Chunk columns a blast may load per tick.
+	# Default: 6
+	# Range: 1 ~ 64
+	chunkLoadsPerTick = 6
+	#How many blasts may run at once per dimension.
+	# Default: 24
+	# Range: 1 ~ 256
+	maxActiveBlasts = 24
+	#Set to false to keep every TNT purely cosmetic (no block damage).
+	griefing = true
+	#Multiplies every blast radius. 0.5 halves the whole mod.
+	# Default: 1.0
+	# Range: 0.05 ~ 4.0
+	radiusScale = 1.0
+	#Multiplies the fuse of every TNT. 0.5 makes them go off twice as fast, 2.0 gives you twice the time to run.
+	# Default: 1.0
+	# Range: 0.1 ~ 10.0
+	fuseScale = 1.0
+
+#Who is allowed to be blown up. A blast stopped here still makes its sound,
+#its particles and its entity damage - only the block damage is held back.
+[protection]
+	#Also obey /gamerule mobGriefing (off by default: vanilla TNT ignores that rule, and servers often turn it off only to stop creepers).
+	obeyMobGriefing = false
+	#Leave every block that holds a block entity standing - chests, spawners, and the machines of other mods.
+	protectBlockEntities = false
+	#Blocks around the overworld spawn point that no blast may touch. 0 turns it off.
+	# Default: 0
+	# Range: 0 ~ 512
+	spawnProtectionRadius = 0
+	#Comma separated dimension ids where no TNT may break blocks, e.g. minecraft:the_end,mypack:lobby
+	blockedDimensions = ""
+	#Comma separated TNTs this server does not allow, e.g. nuke_tnt,tntexpansion:black_hole_tnt. A listed TNT still lights but only goes off as a harmless pop. nuke* matches every TNT starting with nuke, * matches all.
+	disabledTnts = ""

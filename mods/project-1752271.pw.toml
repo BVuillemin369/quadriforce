@@ -1,0 +1,13 @@
+name = "project-1752271"
+filename = "tonitnt-neoforge-1.21.1-3.2.0.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "9312f27cb64c22ef6c9883b4a91047e2ed5a7eab"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10229332
+project-id = 1752271

@@ -1,0 +1,16 @@
+name = "Minions Remastered"
+filename = "minions_remastered-1.21.1-1.2.0-BETA.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "ae5521fc23719619ce37d43aaeb278bc9f7b8a28"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9670745
+project-id = 575241
+
+[option]
+optional = true

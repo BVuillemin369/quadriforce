@@ -1,0 +1,13 @@
+name = "project-1685225"
+filename = "tntexpansion-neoforge-1.21.1-6.1.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "f0b68a8a21f5a9454f4dde6be3fe45765a097aa9"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10229524
+project-id = 1685225

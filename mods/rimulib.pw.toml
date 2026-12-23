@@ -1,0 +1,13 @@
+name = "Rimulib"
+filename = "rimulib-1.4.1-neoforge.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "e1a066d657d6cd05ee05f14d3025dac5035be4e1"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10436052
+project-id = 1753907

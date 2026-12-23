@@ -1,0 +1,13 @@
+name = "Photon"
+filename = "photon-neoforge-1.21.1-2.2.14-all.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "4d2d78febe479a98c252c2fc0fad5fe11c6b7076"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10461175
+project-id = 871522

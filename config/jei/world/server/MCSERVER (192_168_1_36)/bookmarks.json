@@ -1,0 +1,9 @@
+[
+  {"version":2},
+  {"ingredient":{"id":"minecraft:pumpkin"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"minecraft:iron_pickaxe"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"recipe":"create:crafting/materials/andesite_alloy_from_zinc","recipeType":"minecraft:crafting","bookmarkType":"RECIPE"},
+  {"recipe":"sophisticatedbackpacks:mob_catcher_upgrade","recipeType":"minecraft:crafting","bookmarkType":"RECIPE"},
+  {"recipe":"refurbished_furniture:workbench","recipeType":"minecraft:crafting","bookmarkType":"RECIPE"},
+  {"ingredient":{"id":"minecraft:string"},"type":"item_stack","bookmarkType":"INGREDIENT"}
+]

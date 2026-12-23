@@ -1,0 +1,13 @@
+name = "God Wand"
+filename = "godwand-neoforge-1.10.6.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "22e7e153869d5577aa9151fa287f17b4401d91ba"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10462060
+project-id = 1760928
